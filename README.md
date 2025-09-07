@@ -22,8 +22,8 @@ pip install pandas numpy matplotlib scikit-learn jupyter
 🚀 How to Run
 
 1. Clone the repository:
-git clone https://github.com/your-username/sales-forecasting.git
-cd sales-forecasting
+git clone https://github.com/RunseweMichael/Sales-Forecast-Model
+cd Task 7 - Sales Forecasting Description
 
 2. Open the notebook:
 jupyter notebook Sales Forecasting Description.ipynb
